@@ -1,0 +1,59 @@
+{
+  "home": {
+    "title": "Roleta de Filmes",
+    "subtitle": "Deixe a sorte escolher!",
+    "spin_button": "GIRAR!",
+    "configure_filters": "Configurar Filtros",
+    "no_filters": "Nenhum filtro selecionado",
+    "filters_active": "{count} filtro(s) ativo(s)"
+  },
+  "filters": {
+    "title": "Filtros",
+    "media_type": "Tipo de Mídia",
+    "movies": "Filmes",
+    "series": "Séries",
+    "both": "Ambos",
+    "genres": "Gêneros",
+    "year_range": "Período",
+    "year_from": "De",
+    "year_to": "Até",
+    "min_rating": "Nota Mínima",
+    "search_actor": "Buscar Ator/Atriz",
+    "apply": "Aplicar Filtros",
+    "clear": "Limpar Tudo"
+  },
+  "result": {
+    "title": "Resultado",
+    "your_pick": "Seu filme/série é...",
+    "spin_again": "Girar Novamente",
+    "view_details": "Ver Detalhes",
+    "add_favorite": "Adicionar aos Favoritos",
+    "no_results": "Nenhum resultado encontrado",
+    "try_different_filters": "Tente filtros diferentes"
+  },
+  "details": {
+    "overview": "Sinopse",
+    "cast": "Elenco",
+    "rating": "Avaliação",
+    "release_date": "Data de Lançamento",
+    "first_air_date": "Estreia",
+    "seasons": "Temporadas",
+    "runtime": "Duração",
+    "minutes": "min"
+  },
+  "settings": {
+    "title": "Configurações",
+    "language": "Idioma",
+    "theme": "Tema",
+    "dark_mode": "Modo Escuro",
+    "light_mode": "Modo Claro"
+  },
+  "common": {
+    "loading": "Carregando...",
+    "error": "Erro ao carregar dados",
+    "retry": "Tentar Novamente",
+    "cancel": "Cancelar",
+    "save": "Salvar",
+    "back": "Voltar"
+  }
+}

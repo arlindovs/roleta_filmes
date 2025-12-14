@@ -1,0 +1,59 @@
+{
+    "home": {
+        "title": "Movie Roulette",
+        "subtitle": "Let luck decide!",
+        "spin_button": "SPIN!",
+        "configure_filters": "Configure Filters",
+        "no_filters": "No filters selected",
+        "filters_active": "{count} filter(s) active"
+    },
+    "filters": {
+        "title": "Filters",
+        "media_type": "Media Type",
+        "movies": "Movies",
+        "series": "TV Series",
+        "both": "Both",
+        "genres": "Genres",
+        "year_range": "Year Range",
+        "year_from": "From",
+        "year_to": "To",
+        "min_rating": "Minimum Rating",
+        "search_actor": "Search Actor/Actress",
+        "apply": "Apply Filters",
+        "clear": "Clear All"
+    },
+    "result": {
+        "title": "Result",
+        "your_pick": "Your pick is...",
+        "spin_again": "Spin Again",
+        "view_details": "View Details",
+        "add_favorite": "Add to Favorites",
+        "no_results": "No results found",
+        "try_different_filters": "Try different filters"
+    },
+    "details": {
+        "overview": "Overview",
+        "cast": "Cast",
+        "rating": "Rating",
+        "release_date": "Release Date",
+        "first_air_date": "First Air Date",
+        "seasons": "Seasons",
+        "runtime": "Runtime",
+        "minutes": "min"
+    },
+    "settings": {
+        "title": "Settings",
+        "language": "Language",
+        "theme": "Theme",
+        "dark_mode": "Dark Mode",
+        "light_mode": "Light Mode"
+    },
+    "common": {
+        "loading": "Loading...",
+        "error": "Error loading data",
+        "retry": "Retry",
+        "cancel": "Cancel",
+        "save": "Save",
+        "back": "Back"
+    }
+}

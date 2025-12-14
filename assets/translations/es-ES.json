@@ -1,0 +1,59 @@
+{
+    "home": {
+        "title": "Ruleta de Películas",
+        "subtitle": "¡Deja que la suerte decida!",
+        "spin_button": "¡GIRAR!",
+        "configure_filters": "Configurar Filtros",
+        "no_filters": "Sin filtros seleccionados",
+        "filters_active": "{count} filtro(s) activo(s)"
+    },
+    "filters": {
+        "title": "Filtros",
+        "media_type": "Tipo de Medio",
+        "movies": "Películas",
+        "series": "Series",
+        "both": "Ambos",
+        "genres": "Géneros",
+        "year_range": "Rango de Años",
+        "year_from": "Desde",
+        "year_to": "Hasta",
+        "min_rating": "Calificación Mínima",
+        "search_actor": "Buscar Actor/Actriz",
+        "apply": "Aplicar Filtros",
+        "clear": "Limpiar Todo"
+    },
+    "result": {
+        "title": "Resultado",
+        "your_pick": "Tu elección es...",
+        "spin_again": "Girar de Nuevo",
+        "view_details": "Ver Detalles",
+        "add_favorite": "Agregar a Favoritos",
+        "no_results": "No se encontraron resultados",
+        "try_different_filters": "Prueba filtros diferentes"
+    },
+    "details": {
+        "overview": "Sinopsis",
+        "cast": "Reparto",
+        "rating": "Calificación",
+        "release_date": "Fecha de Estreno",
+        "first_air_date": "Primera Emisión",
+        "seasons": "Temporadas",
+        "runtime": "Duración",
+        "minutes": "min"
+    },
+    "settings": {
+        "title": "Configuración",
+        "language": "Idioma",
+        "theme": "Tema",
+        "dark_mode": "Modo Oscuro",
+        "light_mode": "Modo Claro"
+    },
+    "common": {
+        "loading": "Cargando...",
+        "error": "Error al cargar datos",
+        "retry": "Reintentar",
+        "cancel": "Cancelar",
+        "save": "Guardar",
+        "back": "Volver"
+    }
+}
